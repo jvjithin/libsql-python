@@ -115,7 +115,7 @@ jobs:
           path: dist
 
   windows-x86_64:
-    runs-on: windows-latest
+    runs-on: windows-2022
     strategy:
       matrix:
         target: [x86_64]
